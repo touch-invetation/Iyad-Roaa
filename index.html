@@ -839,7 +839,35 @@ html body main>section.inv:not(.hero):not(.zz1):not(.zz2):not(.zz3) .fam b:not(.
 html body main>section.inv:not(.hero):not(.zz1):not(.zz2):not(.zz3) .iv2-l:not(.mono):not(.g):not(.zz4):not(.zz5){font-size:17px!important}
 html body main>section.inv:not(.hero):not(.zz1):not(.zz2):not(.zz3) .iv2-list span:not(.mono):not(.g):not(.zz4):not(.zz5){font-size:16px!important}
 html body main>section.inv:not(.hero):not(.zz1):not(.zz2):not(.zz3) img.iv2-nm{width:min(74%,280px)!important;height:auto!important;margin:30px auto 32px!important}
-</style></head><body class="lock">
+</style><style id="rsvp-css">
+html body main>section#rsvp{display:flex;flex-direction:column;align-items:center;padding:30px 24px 34px!important;text-align:center}
+#rsvp [hidden]{display:none!important}
+#rsvp form{width:100%;max-width:300px;display:flex;flex-direction:column;align-items:stretch;gap:12px}
+html body main>section#rsvp :is(p,span,b,label,input,button,output){font-family:'Tajawal','Almarai',sans-serif!important;letter-spacing:0!important;color:#0f2f6e;-webkit-text-fill-color:currentColor}
+#rsvp .ric{width:34px;height:34px;margin:2px auto -4px}
+#rsvp .rl{margin:0 0 6px;font-size:17px!important}
+#rsvp .rlb{text-align:right;font-size:15px!important;margin-bottom:-6px}
+#rsvp #rn{width:100%;box-sizing:border-box;height:48px;padding:0 14px;border:1px solid #6f93c4;border-radius:12px;background:rgba(255,255,255,.65);font-size:17px!important;text-align:right;direction:rtl}
+#rsvp #rn::placeholder{color:#5d7ba8;-webkit-text-fill-color:#5d7ba8;opacity:1}
+#rsvp .rop{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+#rsvp .rop label{position:relative;cursor:pointer}
+#rsvp .rop input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:pointer}
+#rsvp .rop span{display:flex;align-items:center;justify-content:center;min-height:48px;padding:0 6px;border:1px solid #6f93c4;border-radius:12px;background:rgba(255,255,255,.45);font-size:15px!important}
+html body main>section#rsvp .rop input:checked+span{background:#0f2f6e;border-color:#0f2f6e;color:#fff;font-weight:500!important}
+#rsvp :is(#rn,button):focus-visible,#rsvp .rop input:focus-visible+span{outline:2px solid #4a6fa5;outline-offset:2px}
+#rsvp .rct{display:flex;align-items:center;justify-content:space-between;font-size:16px}
+#rsvp .rct>div{display:flex;align-items:center;gap:6px;direction:ltr}
+#rsvp .rct button{width:44px;height:44px;padding:0;border:1px solid #6f93c4;border-radius:50%;background:rgba(255,255,255,.6);font-size:22px!important;line-height:1;cursor:pointer}
+#rsvp output{min-width:34px;font-size:20px;font-weight:500!important}
+html body main>section#rsvp .rer{margin:0;font-size:15px!important;color:#9c2f2f;font-weight:500!important}
+#rsvp .rer:empty{display:none}
+html body main>section#rsvp .rsb{width:190px;margin:2px auto 0;height:50px;border:0;border-radius:25px;background:#1f3f7d;color:#fff;font-size:18px!important;font-weight:500!important;cursor:pointer}
+#rsvp .rsb:disabled{opacity:.65}
+#rsvp .rok{padding:14px 0 10px}
+#rsvp .rok b{display:block;font-size:21px!important;font-weight:700!important}
+#rsvp .rok p{margin:8px 0 0;font-size:16px!important}
+</style>
+</head><body class="lock">
 <audio id="bgm" loop preload="auto" src="music.mp3"></audio>
 <button id="mbtn" type="button" aria-label="تشغيل أو إيقاف الموسيقى" class="off"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9z" fill="#0f2f6e"/><g class="on-w" fill="none" stroke="#0f2f6e" stroke-width="1.8" stroke-linecap="round"><path d="M16 9a4 4 0 0 1 0 6"/><path d="M18.5 6.5a8 8 0 0 1 0 11"/></g><path class="off-s" d="M16 9l5 6M21 9l-5 6" stroke="#0f2f6e" stroke-width="1.8" stroke-linecap="round"/></svg></button>
 <div id="cover" role="button" tabindex="0" aria-label="افتح الدعوة">
@@ -870,6 +898,60 @@ html body main>section.inv:not(.hero):not(.zz1):not(.zz2):not(.zz3) img.iv2-nm{w
  <div class="nic"><svg viewBox="0 0 64 64" width="56" height="56" aria-hidden="true"><circle cx="32" cy="32" r="29" fill="rgba(255,255,255,.35)" stroke="#6f93c4" stroke-width="1.6"/><g fill="#0f2f6e"><circle cx="25" cy="19" r="4.2"/><path d="M25 24.5c-5 0-8 4.5-8 10l-2 12h20l-2-12c0-5.5-3-10-8-10z"/><circle cx="44" cy="31" r="3.2"/><path d="M44 35.5c-3.5 0-5.5 3-5.5 6.5l-.5 6h12l-.5-6c0-3.5-2-6.5-5.5-6.5z"/></g><path d="M14 14L50 50" stroke="#f4eee3" stroke-width="6" stroke-linecap="round"/><path d="M14 14L50 50" stroke="#4a6fa5" stroke-width="2.4" stroke-linecap="round"/></svg><svg viewBox="0 0 64 64" width="56" height="56" aria-hidden="true"><circle cx="32" cy="32" r="29" fill="rgba(255,255,255,.35)" stroke="#6f93c4" stroke-width="1.6"/><rect x="23" y="14" width="18" height="36" rx="4" fill="none" stroke="#0f2f6e" stroke-width="2.4"/><circle cx="32" cy="45" r="1.8" fill="#0f2f6e"/><path d="M28 19h8" stroke="#0f2f6e" stroke-width="2" stroke-linecap="round"/><path d="M14 14L50 50" stroke="#f4eee3" stroke-width="6" stroke-linecap="round"/><path d="M14 14L50 50" stroke="#4a6fa5" stroke-width="2.4" stroke-linecap="round"/></svg></div>
  <div class="nt2">احـتراماً لخصـوصية العـروس والحـضور<br>يمنـع التصـوير<br>يمنـع اصطحـاب الأطفـال</div>
 </section>
+<section class="dk rsvp" id="rsvp" aria-label="تأكيد الحضور">
+ <form id="rf" novalidate>
+  <img class="ric" alt="" aria-hidden="true" src="data:image/webp;base64,UklGRuYDAABXRUJQVlA4WAoAAAAQAAAAMQAAMQAAQUxQSHsDAAABoEXbtilJWuecm2jbtm3btm3btm3btm3bdrLsePH2x4t4EZE96j8iJoDxsUUK9xQ2YCyoHzYw3Glb+oQb7rjxjNU7MR8ITtseH41TsfrNURPhrXNmf0ka9sY1517xYp/0+dJEDQ+3JjkL/KJhF88RgE1/Qq+GrEsUimHNMGb4Vj+vgOEpMOZ9X32L4sCKGyw6IeZNcG7R7wuRnKInpvlUryWCVaXsy4OnJBpyVpW2pI36iWWGalvamPPl70dJ3yyJN3a1HiEom7haLxuGp7lP/FNDlifKGVP/qx0bcJapjpkfN8OY60N9Px1WylkqHzQtVspo/0obE5h5G7P/pPPwUsF6+rq9IV7QXiSKbeyn/6bDym2kT9saAJ7WfnWMiX7R2kS5VfTHBA0Y9rZ2IGpgPKX9SWWcuUZqebyBqbq1PF7vXh1VzuBFnUsqldhPP0+O1YKXtGc5Ervqj1nwEkbHuzqToKYxXZdWwksZk32lu/Go44lz1DMXXsPaOVPfT4qVIlinosucSO4eYRyaa28CMI/EcoN0MEGDzmHS4/NjgDHTzdIlODWNdf/S6+1YIwT7DNLoG7Zddv6lNr+oT6PPwClOu9QWd2X6cA6cBi0wDhubSdVxVSnTpQbuzuL9eZ7nXUvjbuXcmf7I98fkUp5VKrmUj/v6jDmwNpYcXK1K1f+umQ+3EhZMcvJfUuWVU/dYe4kFF199p+OfGCUNvmx6gumXWHOPC3+RhpzagdexYNXPpO8OX8goOedeH0q/b0cYGJNs+Y70/PR4DXOOGK2u/SfFLJK7e0Qy6NzmR2WXhYVHGB0HD9MXM+EF53zpidmwcMp6OFNen+vedgwsOav9o3cmxCA4Wzo/SEbDYRw8RndhBlgbK/XpOhxnL+l0wmmmJ3ar6CycYmIHaR2c+bp0DWE01xLHKVuLKBA8oKcwHtH7k+A025wH9W47VnBWyLOlWVdag0TznQUHaV+iAPaazuBB3YPTysSZejewQuJQPTnnMK1FtMRZYJTWJwrB5vp9f307IdYSjId0Vi1nVY29XucStDZxqJ6jprNilr+nPUktCjZS1+RYjVVy9WgTokXOItnYefEaC1S6Mq3eMmO20dUlagCrLCathrdsllH5UvWgmq1OtGzWkdnS9cIrWhFv2Qyj8kXrwZEXtWEtAo49z/hfe9hAcC81fgQAVlA4IEQAAADwAwCdASoyADIAPikUiUMhoSERBAAYAoS0gDsAfgAAEZ9x1gArxCmAAP7v3l///VofLQ+Wh+wp//8pV4LG5vgAAAAAAA==">
+  <p class="rl">يسعدنا تأكيد حضوركم</p>
+  <label class="rlb" for="rn">الاسم الكامل</label>
+  <input id="rn" name="name" type="text" maxlength="60" autocomplete="name" placeholder="الاسم والعائلة">
+  <div class="rop" role="radiogroup" aria-label="هل ستحضرون؟">
+   <label><input type="radio" name="att" value="yes"><span>سأحضر بإذن الله</span></label>
+   <label><input type="radio" name="att" value="no"><span>أعتذر عن الحضور</span></label>
+  </div>
+  <div class="rct" id="rct" hidden>
+   <span id="rcl">عدد الأشخاص</span>
+   <div><button type="button" id="rm" aria-label="تقليل العدد">−</button><output id="rc" aria-labelledby="rcl">1</output><button type="button" id="rp" aria-label="زيادة العدد">+</button></div>
+  </div>
+  <p class="rer" id="rer" role="alert"></p>
+  <button class="rsb" id="rsb" type="submit">تأكيد</button>
+ </form>
+ <div class="rok" id="rok" role="status" hidden><b></b><p></p></div>
+</section>
+<script id="rsvp-js">
+window.RSVP_CONFIG={apiKey:"AIzaSyBxzEKOQ8NrNqgeJp1XePLEsbEKXdXHla4",projectId:"my-wedding-cards",collection:"rsvp_iyad_roaa"};
+(function(){
+  var C=window.RSVP_CONFIG,$=function(i){return document.getElementById(i)},f=$("rf"),n=1,busy=false,LS=C.collection;
+  var B="https://firestore.googleapis.com/v1/projects/"+encodeURIComponent(C.projectId)+"/databases/(default)/documents/"+encodeURIComponent(C.collection),K="key="+encodeURIComponent(C.apiKey);
+  function err(t){$("rer").textContent=t||""}
+  function key(s){return s.normalize("NFKC").replace(/[\u064B-\u065F\u0670\u0640\u200B-\u200F]/g,"").replace(/[أإآٱ]/g,"ا").replace(/ى/g,"ي").replace(/ة/g,"ه").replace(/ؤ/g,"و").replace(/ئ/g,"ي").replace(/[\/\\.#$\[\]_]/g," ").trim().replace(/\s+/g," ").toLowerCase()}
+  function count(v){n=Math.min(10,Math.max(1,v));$("rc").textContent=n}
+  function done(yes){f.hidden=true;var o=$("rok");o.hidden=false;
+    o.querySelector("b").textContent=yes?"تم تأكيد حضوركم":"وصلنا اعتذاركم";
+    o.querySelector("p").textContent=yes?"بانتظاركم لنفرح معًا":"شكرًا لإعلامنا، ونتمنى لكم كل الخير"}
+  $("rm").onclick=function(){count(n-1)};$("rp").onclick=function(){count(n+1)};
+  f.addEventListener("change",function(e){if(e.target.name==="att"){$("rct").hidden=e.target.value!=="yes";err()}});
+  f.addEventListener("submit",function(e){
+    e.preventDefault();if(busy)return;err();
+    var name=$("rn").value.trim().replace(/\s+/g," "),k=key(name),r=f.querySelector("input[name=att]:checked");
+    if(k.split(" ").filter(Boolean).length<2){err("اكتبوا الاسم والعائلة من فضلكم");$("rn").focus();return}
+    if(!r){err("اختاروا الحضور أو الاعتذار");return}
+    var yes=r.value==="yes";busy=true;$("rsb").disabled=true;$("rsb").textContent="جاري الإرسال…";
+    fetch(B+"?documentId="+encodeURIComponent(k)+"&"+K,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({fields:{
+      name:{stringValue:name},guests:{integerValue:String(yes?n:0)},attending:{booleanValue:yes},createdAt:{timestampValue:new Date().toISOString()}}})
+    }).then(function(q){
+      if(q.status===409){err("هذا الاسم مسجّل من قبل");return}
+      if(!q.ok)throw new Error(q.status);
+      try{localStorage.setItem(LS,JSON.stringify({id:k,attending:yes}))}catch(_){}
+      done(yes)
+    }).catch(function(q){console.error("RSVP",q);err("تعذّر الإرسال، حاولوا مرة ثانية")})
+    .then(function(){busy=false;$("rsb").disabled=false;$("rsb").textContent="تأكيد"})
+  });
+  /* إذا سجّل من نفس الجهاز بتبين رسالة الشكر، وإذا انحذف اسمه من Firebase بيرجع النموذج */
+  var s=null;try{s=JSON.parse(localStorage.getItem(LS)||"null")}catch(_){}
+  if(s&&s.id)fetch(B+"/"+encodeURIComponent(s.id)+"?"+K).then(function(q){
+    if(q.status===404){try{localStorage.removeItem(LS)}catch(_){}}else if(q.ok)done(s.attending)}).catch(function(){});
+})();
+</script>
 <section class="thanks dk">
  <div class="orn"></div>
  <div class="cndl"><svg width="24" height="68" viewBox="-12 -36 24 76"><g class="fl2"><path d="M0-6C-7-16-2-24 0-32 2-24 7-16 0-6Z" fill="#f4b940"/><path d="M0-8C-3-14-1-18 0-22 1-18 3-14 0-8Z" fill="#fff3c2"/></g><rect x="-7" y="-4" width="14" height="40" rx="2" fill="#f4ead3" stroke="#6f93c4"/></svg><svg width="24" height="68" viewBox="-12 -36 24 76"><g class="fl2"><path d="M0-6C-7-16-2-24 0-32 2-24 7-16 0-6Z" fill="#f4b940"/><path d="M0-8C-3-14-1-18 0-22 1-18 3-14 0-8Z" fill="#fff3c2"/></g><rect x="-7" y="-4" width="14" height="40" rx="2" fill="#f4ead3" stroke="#6f93c4"/></svg></div>
